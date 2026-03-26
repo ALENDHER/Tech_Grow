@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<body>
+    <h1>STOP WATCH</h1>
+
+    <h1 id="myh1"></h1>
+    <button onclick="starttimer()">start</button>
+    <button onclick="pausetimer()">pause</button>
+    <button onclick="resettimer()">reset</button>
+
+    <script>
+        var seconds = 0, mins = 0, hours = 0;
+        var store;
+        function starttimer() {
+            store = setInterval(timer, 1000);
+        }
+        function pausetimer() {
+            clearInterval(store);
+        }
+        function resettimer() {
+            seconds = 0;
+            mins = 0;
+            hours = 0;
+            document.getElementById("myh1").innerHTML =
+                `${hours.toString().padStart(2, "0")} hrs 
+     ${mins.toString().padStart(2, "0")} mins 
+     ${seconds.toString().padStart(2, "0")} s`;
+        }
+
+        function timer() {
+            seconds++;
+            if (seconds == 60) {
+                mins++;
+                seconds = 0;
+            }
+            if (mins == 60) {
+                mins++;
+                seconds = 0;
+
+            }
+            if (mins == 60) {
+                hours++;
+                mins = 0;
+                seconds = 0;
+
+            }
+            document.getElementById("myh1").innerHTML =
+                `${hours.toString().padStart(2, "0")} hrs 
+     ${mins.toString().padStart(2, "0")} mins 
+     ${seconds.toString().padStart(2, "0")} s`;
+
+
+        }
+
+    </script>
+</body>

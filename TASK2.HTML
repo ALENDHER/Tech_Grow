@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .logo img {
+            width: 150px;
+            height: auto;
+        }
+        .main-nav {
+            background-color: orangered;
+            height: 120px;   
+            display: flex;
+            align-items: center;
+            padding: 0px;
+           
+        }
+
+        .nav-list {
+            display: flex;
+            font-size: 20px;
+            list-style: none;
+            gap: 150px;
+            margin-left: 200px;
+            align-items: center;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            display: none;
+            background: black;
+            min-width: 150px;
+            list-style: none;
+            padding: 10px;
+            align-items: center;
+        }
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+        
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+        h1 {
+    text-align: center;
+    color: orangered;
+}
+
+p {
+    font-size: 18px;
+    text-align: center;
+    padding: 0 50px;
+}
+    
+.footer {
+    background-color: orangered;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+    </style>
+</head>
+<body>
+    <header class="main-nav">
+        <a href="logo.jpg" class="logo">
+           logo
+        </a>
+
+        <nav class="main-nav">
+            <ul class="nav-list">
+                <li><a href="">Home</a></li>
+                <li class="dropdown">
+                    <a href="">Tickets</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="">Home Series </a></li>
+                        <li><a href="">Away Series </a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="">Squad</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="">Indian players</a></li>
+                        <li><a href="">Foreign players</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="">Matches</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+       <img src="SRH.jpg" alt="stadium image" width="100%">
+
+   
+    <h1>Sunrisers Hyderabad (SRH)</h1>
+
+<p>
+Sunrisers Hyderabad (SRH) is a professional cricket team that plays in the Indian Premier League (IPL). 
+The team was established in 2012 and represents the city of Hyderabad. 
+SRH won their first IPL title in 2016 and is known for its strong bowling attack and team spirit. 
+The team plays its home matches at Rajiv Gandhi International Cricket Stadium. 
+The team colors are orange and black, representing energy and strength.
+</p>
+<footer class="footer">
+    <h2>Follow us for more information</h2>
+    <p>
+        Stay connected with us on social media for latest updates, match news, and team announcements.
+    </p>
+</footer>
+</body>
+</html>
